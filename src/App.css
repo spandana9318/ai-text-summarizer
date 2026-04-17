@@ -1,38 +1,123 @@
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding: 24px;
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+  color: #e2e8f0;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.summarizer-card {
+  width: 100%;
+  max-width: 760px;
+  background: rgba(15, 23, 42, 0.96);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 24px;
+  box-shadow: 0 32px 80px rgba(15, 23, 42, 0.45);
+  padding: 32px;
+}
+
+.summarizer-card h1 {
+  margin: 0 0 12px;
+  font-size: clamp(2rem, 2.5vw, 2.75rem);
+  letter-spacing: -0.04em;
+}
+
+.summarizer-card p {
+  margin: 0 0 24px;
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.source-text {
+  width: 100%;
+  resize: vertical;
+  min-height: 240px;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  background: #0f172a;
+  color: #f8fafc;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-end;
+}
+
+.control-group {
+  flex: 1;
+  min-width: 160px;
+}
+
+.control-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  background: #0f172a;
+  color: #f8fafc;
+  font-size: 1rem;
+}
+
+.summarize-button {
+  padding: 16px 28px;
+  border: none;
+  border-radius: 14px;
+  background: #2563eb;
   color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
-.App-link {
-  color: #61dafb;
+.output-section {
+  margin-top: 28px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.summary-output {
+  width: 100%;
+  resize: vertical;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  background: #111827;
+  color: #f8fafc;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.summarize-button:hover {
+  transform: translateY(-1px);
+  background: #1d4ed8;
+}
+
+.summarize-button:active {
+  transform: translateY(0px);
+}
+
+@media (max-width: 640px) {
+  .controls-row {
+    flex-direction: column;
+    align-items: stretch;
   }
-  to {
-    transform: rotate(360deg);
+
+  .summarize-button {
+    width: 100%;
   }
 }

@@ -1,70 +1,121 @@
-# Getting Started with Create React App
+# 🧠 AI Text Summarizer (GenAI Project)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple yet powerful **Generative AI-based text summarization application** that converts long paragraphs into concise summaries using Google Gemini API.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+* ✨ Summarizes long text into short, meaningful content
+* 📏 Custom summary length (user-controlled)
+* ⚡ Fast response using Gemini LLM
+* 🧩 Clean and minimal UI
+* 🔐 Secure API handling using environment variables
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🧠 What This Project Demonstrates
 
-### `npm test`
+* Integration with **Generative AI APIs**
+* Understanding of **Large Language Models (LLMs)**
+* Basic **Prompt Engineering**
+* Frontend development using **React.js**
+* Handling API responses and dynamic rendering
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🛠️ Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+* **Frontend:** React.js
+* **API:** Google Gemini (Generative AI)
+* **HTTP Client:** Fetch API / Axios
+* **Environment Handling:** `.env`
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## ⚙️ Setup Instructions
 
-### `npm run eject`
+### 1. Clone the repository
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+git clone https://github.com/spandana9318/ai-text-summarizer.git
+cd ai-text-summarizer
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 2. Install dependencies
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm install
+```
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 3. Add environment variables
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Create a `.env` file in the root:
 
-### Code Splitting
+```env
+REACT_APP_GEMINI_API_KEY=your_api_key_here
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+### 4. Run the application
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+npm start
+```
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 🧪 Example Usage
 
-### Advanced Configuration
+**Input:**
+A long paragraph about Artificial Intelligence.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+**Output:**
+A concise summary with key points based on selected length.
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 🔍 How It Works
 
-### `npm run build` fails to minify
+1. User inputs text
+2. Application sends request to Gemini API
+3. Prompt is structured to control output format
+4. Model generates summarized text
+5. Output is displayed in UI
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## ⚠️ Notes
+
+* API key is not included for security reasons
+* Free-tier APIs may have rate limits or delays
+
+---
+
+## 🌱 Future Improvements
+
+* Add multiple summary formats (bullet points, detailed, simple)
+* Improve UI/UX
+* Add copy-to-clipboard feature
+* Deploy using Vercel
+* Convert into **domain-specific summarizer (e.g., healthcare)**
+
+---
+
+## 👩‍💻 Author
+
+**Spandana**
+
+---
+
+## ⭐ Acknowledgements
+
+* Google Gemini API
+* Open-source learning resources
+
+---
